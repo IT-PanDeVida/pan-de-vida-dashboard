@@ -840,11 +840,11 @@
     },
     "basicFarm": {
       "goal": 118,
-      "done": 167
+      "done": 168
     },
     "multiplication": {
       "goal": 108,
-      "done": 139
+      "done": 138
     },
     "urbanFarm": {
       "goal": null,
@@ -854,7 +854,7 @@
     "newThisYear": {
       "ideal": 12,
       "full": 12,
-      "basic": 34,
+      "basic": 35,
       "multiplication": 67,
       "urban": 36
     },
@@ -869,7 +869,7 @@
       17,
       13,
       12,
-      2,
+      3,
       0
     ],
     "urbanMonthly": [
@@ -925,7 +925,7 @@
       4,
       3,
       3,
-      2,
+      3,
       0
     ],
     "multiplicationMonthly": [
@@ -962,7 +962,7 @@
       143,
       144,
       155,
-      89,
+      92,
       0
     ],
     "fund": {
@@ -1061,7 +1061,7 @@
       228,
       204,
       207,
-      121,
+      126,
       0
     ]
   },
@@ -1226,7 +1226,7 @@
       1620,
       986,
       1066,
-      850,
+      861,
       0
     ]
   },
@@ -1425,11 +1425,11 @@
       143,
       144,
       155,
-      89,
+      92,
       0
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-11-27T20:00:12.668Z",
+  "lastUpdated": "2026-11-28T18:58:54.956Z",
   "syncWarnings": []
 }
