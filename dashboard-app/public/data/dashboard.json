@@ -1,8 +1,8 @@
 {
   "overview": {
-    "totalBeneficiaries": 2829,
-    "totalAccounts": 762,
-    "newFamilies": 168,
+    "totalBeneficiaries": 2839,
+    "totalAccounts": 765,
+    "newFamilies": 171,
     "totalDeliveries": 9990,
     "deliveriesMonthly": [
       268,
@@ -18,7 +18,7 @@
       594,
       0
     ],
-    "totalReached": 2277
+    "totalReached": 2320
   },
   "hotMeals": {
     "plates": 5543,
@@ -56,7 +56,7 @@
       "registered": 780,
       "households": 226,
       "notRegistered": 139,
-      "activeHouseholds": 768,
+      "activeHouseholds": 771,
       "avgHouseholdSize": 3.71
     }
   },
@@ -844,18 +844,18 @@
     },
     "multiplication": {
       "goal": 108,
-      "done": 138
+      "done": 148
     },
     "urbanFarm": {
       "goal": null,
       "done": 27
     },
-    "total": 397,
+    "total": 407,
     "newThisYear": {
       "ideal": 12,
       "full": 12,
       "basic": 35,
-      "multiplication": 67,
+      "multiplication": 77,
       "urban": 36
     },
     "monthly": [
@@ -869,7 +869,7 @@
       17,
       13,
       12,
-      3,
+      13,
       0
     ],
     "urbanMonthly": [
@@ -939,7 +939,7 @@
       10,
       10,
       9,
-      0,
+      10,
       0
     ]
   },
@@ -950,7 +950,7 @@
     "finished": 102,
     "aborted": 79,
     "marketReady": 10,
-    "participants": 345,
+    "participants": 356,
     "participantsMonthly": [
       13,
       78,
@@ -960,9 +960,9 @@
       147,
       145,
       143,
-      144,
+      145,
       155,
-      109,
+      127,
       0
     ],
     "fund": {
@@ -1059,9 +1059,9 @@
       227,
       232,
       228,
-      204,
+      201,
       207,
-      152,
+      182,
       0
     ]
   },
@@ -1144,7 +1144,7 @@
     "vbsUnique": 464,
     "professionsOfFaith": 0,
     "professionsOfFaithAllTime": 2,
-    "personasAlcanzadas": 2231,
+    "personasAlcanzadas": 2274,
     "biblesMonthly": [
       12,
       41,
@@ -1224,20 +1224,20 @@
       998,
       995,
       1620,
-      986,
+      990,
       1066,
-      930,
+      1004,
       0
     ]
   },
   "beneficiaries": {
     "combined": {
-      "accounts": 762,
-      "beneficiaries": 2829,
-      "girls": 425,
-      "boys": 426,
-      "newFamilies": 168,
-      "newUB": 609,
+      "accounts": 765,
+      "beneficiaries": 2839,
+      "girls": 426,
+      "boys": 429,
+      "newFamilies": 171,
+      "newUB": 619,
       "newFamiliesMonthly": [
         2,
         9,
@@ -1249,7 +1249,7 @@
         19,
         22,
         14,
-        28,
+        31,
         0
       ],
       "newUBMonthly": [
@@ -1263,17 +1263,17 @@
         63,
         76,
         62,
-        105,
+        115,
         0
       ]
     },
     "quito": {
-      "accounts": 421,
-      "beneficiaries": 1410,
-      "girls": 248,
-      "boys": 261,
-      "newFamilies": 97,
-      "newUB": 337,
+      "accounts": 424,
+      "beneficiaries": 1420,
+      "girls": 249,
+      "boys": 264,
+      "newFamilies": 100,
+      "newUB": 347,
       "newFamiliesMonthly": [
         0,
         3,
@@ -1285,7 +1285,7 @@
         9,
         11,
         5,
-        18,
+        21,
         0
       ],
       "newUBMonthly": [
@@ -1299,7 +1299,7 @@
         26,
         38,
         19,
-        62,
+        72,
         0
       ]
     },
@@ -1413,7 +1413,7 @@
     "totalCost": 63141.5
   },
   "level3": {
-    "individualsServed": 345,
+    "individualsServed": 356,
     "servedMonthly": [
       13,
       78,
@@ -1423,13 +1423,13 @@
       147,
       145,
       143,
-      144,
+      145,
       155,
-      109,
+      127,
       0
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-11-29T19:21:43.571Z",
+  "lastUpdated": "2026-12-01T00:07:51.860Z",
   "syncWarnings": []
 }
