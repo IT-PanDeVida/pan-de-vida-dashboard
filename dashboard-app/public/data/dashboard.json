@@ -962,8 +962,8 @@
       143,
       145,
       155,
-      127,
-      0
+      129,
+      5
     ],
     "fund": {
       "year": 2026,
@@ -1060,9 +1060,9 @@
       232,
       228,
       201,
-      207,
-      182,
-      0
+      208,
+      186,
+      6
     ]
   },
   "sharkTank": {
@@ -1226,15 +1226,15 @@
       1620,
       990,
       1066,
-      1004,
-      0
+      1015,
+      22
     ]
   },
   "beneficiaries": {
     "combined": {
       "accounts": 765,
       "beneficiaries": 2839,
-      "girls": 426,
+      "girls": 425,
       "boys": 429,
       "newFamilies": 171,
       "newUB": 619,
@@ -1270,7 +1270,7 @@
     "quito": {
       "accounts": 424,
       "beneficiaries": 1420,
-      "girls": 249,
+      "girls": 248,
       "boys": 264,
       "newFamilies": 100,
       "newUB": 347,
@@ -1425,11 +1425,11 @@
       143,
       145,
       155,
-      127,
-      0
+      129,
+      5
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-01T00:07:51.860Z",
+  "lastUpdated": "2026-12-02T09:05:05.749Z",
   "syncWarnings": []
 }
