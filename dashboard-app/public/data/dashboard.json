@@ -1,6 +1,6 @@
 {
   "overview": {
-    "totalBeneficiaries": 2839,
+    "totalBeneficiaries": 2838,
     "totalAccounts": 765,
     "newFamilies": 171,
     "totalDeliveries": 9990,
@@ -18,7 +18,7 @@
       594,
       0
     ],
-    "totalReached": 2320
+    "totalReached": 2319
   },
   "hotMeals": {
     "plates": 5543,
@@ -963,7 +963,7 @@
       145,
       155,
       129,
-      5
+      8
     ],
     "fund": {
       "year": 2026,
@@ -1062,7 +1062,7 @@
       201,
       208,
       186,
-      6
+      10
     ]
   },
   "sharkTank": {
@@ -1144,7 +1144,7 @@
     "vbsUnique": 464,
     "professionsOfFaith": 0,
     "professionsOfFaithAllTime": 2,
-    "personasAlcanzadas": 2274,
+    "personasAlcanzadas": 2273,
     "biblesMonthly": [
       12,
       41,
@@ -1225,19 +1225,19 @@
       995,
       1620,
       990,
-      1066,
+      1065,
       1015,
-      22
+      33
     ]
   },
   "beneficiaries": {
     "combined": {
       "accounts": 765,
-      "beneficiaries": 2839,
-      "girls": 425,
-      "boys": 429,
+      "beneficiaries": 2838,
+      "girls": 424,
+      "boys": 428,
       "newFamilies": 171,
-      "newUB": 619,
+      "newUB": 618,
       "newFamiliesMonthly": [
         2,
         9,
@@ -1262,7 +1262,7 @@
         61,
         63,
         76,
-        62,
+        61,
         115,
         0
       ]
@@ -1271,7 +1271,7 @@
       "accounts": 424,
       "beneficiaries": 1420,
       "girls": 248,
-      "boys": 264,
+      "boys": 263,
       "newFamilies": 100,
       "newUB": 347,
       "newFamiliesMonthly": [
@@ -1305,11 +1305,11 @@
     },
     "imbabura": {
       "accounts": 321,
-      "beneficiaries": 1361,
-      "girls": 172,
+      "beneficiaries": 1360,
+      "girls": 171,
       "boys": 162,
       "newFamilies": 71,
-      "newUB": 272,
+      "newUB": 271,
       "newFamiliesMonthly": [
         2,
         6,
@@ -1334,7 +1334,7 @@
         18,
         37,
         38,
-        43,
+        42,
         43,
         0
       ]
@@ -1426,10 +1426,10 @@
       145,
       155,
       129,
-      5
+      8
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-02T09:05:05.749Z",
+  "lastUpdated": "2026-12-03T13:32:36.340Z",
   "syncWarnings": []
 }
