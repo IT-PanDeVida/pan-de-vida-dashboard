@@ -1,8 +1,8 @@
 {
   "overview": {
-    "totalBeneficiaries": 2844,
-    "totalAccounts": 767,
-    "newFamilies": 172,
+    "totalBeneficiaries": 2847,
+    "totalAccounts": 768,
+    "newFamilies": 173,
     "totalDeliveries": 10265,
     "deliveriesMonthly": [
       266,
@@ -56,7 +56,7 @@
       "registered": 804,
       "households": 232,
       "notRegistered": 139,
-      "activeHouseholds": 773,
+      "activeHouseholds": 774,
       "avgHouseholdSize": 3.71
     }
   },
@@ -1232,12 +1232,12 @@
   },
   "beneficiaries": {
     "combined": {
-      "accounts": 767,
-      "beneficiaries": 2844,
-      "girls": 424,
+      "accounts": 768,
+      "beneficiaries": 2847,
+      "girls": 425,
       "boys": 429,
-      "newFamilies": 172,
-      "newUB": 621,
+      "newFamilies": 173,
+      "newUB": 624,
       "newFamiliesMonthly": [
         2,
         9,
@@ -1250,7 +1250,7 @@
         22,
         14,
         31,
-        1
+        2
       ],
       "newUBMonthly": [
         3,
@@ -1264,7 +1264,7 @@
         76,
         61,
         115,
-        3
+        6
       ]
     },
     "quito": {
@@ -1304,12 +1304,12 @@
       ]
     },
     "imbabura": {
-      "accounts": 322,
-      "beneficiaries": 1363,
-      "girls": 172,
+      "accounts": 323,
+      "beneficiaries": 1366,
+      "girls": 173,
       "boys": 162,
-      "newFamilies": 72,
-      "newUB": 274,
+      "newFamilies": 73,
+      "newUB": 277,
       "newFamiliesMonthly": [
         2,
         6,
@@ -1322,7 +1322,7 @@
         11,
         9,
         10,
-        1
+        2
       ],
       "newUBMonthly": [
         3,
@@ -1336,7 +1336,7 @@
         38,
         42,
         43,
-        3
+        6
       ]
     }
   },
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-08T00:33:52.232Z",
+  "lastUpdated": "2026-12-08T22:27:02.579Z",
   "syncWarnings": []
 }
