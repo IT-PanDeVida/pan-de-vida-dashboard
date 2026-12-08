@@ -1,8 +1,8 @@
 {
   "overview": {
-    "totalBeneficiaries": 2841,
-    "totalAccounts": 766,
-    "newFamilies": 171,
+    "totalBeneficiaries": 2844,
+    "totalAccounts": 767,
+    "newFamilies": 172,
     "totalDeliveries": 10265,
     "deliveriesMonthly": [
       266,
@@ -56,7 +56,7 @@
       "registered": 804,
       "households": 232,
       "notRegistered": 139,
-      "activeHouseholds": 772,
+      "activeHouseholds": 773,
       "avgHouseholdSize": 3.71
     }
   },
@@ -963,7 +963,7 @@
       145,
       156,
       129,
-      20
+      32
     ],
     "fund": {
       "year": 2026,
@@ -1062,7 +1062,7 @@
       201,
       209,
       186,
-      22
+      34
     ]
   },
   "sharkTank": {
@@ -1227,17 +1227,17 @@
       990,
       1065,
       1029,
-      405
+      455
     ]
   },
   "beneficiaries": {
     "combined": {
-      "accounts": 766,
-      "beneficiaries": 2841,
+      "accounts": 767,
+      "beneficiaries": 2844,
       "girls": 424,
       "boys": 429,
-      "newFamilies": 171,
-      "newUB": 618,
+      "newFamilies": 172,
+      "newUB": 621,
       "newFamiliesMonthly": [
         2,
         9,
@@ -1250,7 +1250,7 @@
         22,
         14,
         31,
-        0
+        1
       ],
       "newUBMonthly": [
         3,
@@ -1264,13 +1264,13 @@
         76,
         61,
         115,
-        0
+        3
       ]
     },
     "quito": {
       "accounts": 425,
       "beneficiaries": 1423,
-      "girls": 248,
+      "girls": 247,
       "boys": 264,
       "newFamilies": 100,
       "newUB": 347,
@@ -1304,12 +1304,12 @@
       ]
     },
     "imbabura": {
-      "accounts": 321,
-      "beneficiaries": 1360,
-      "girls": 171,
+      "accounts": 322,
+      "beneficiaries": 1363,
+      "girls": 172,
       "boys": 162,
-      "newFamilies": 71,
-      "newUB": 271,
+      "newFamilies": 72,
+      "newUB": 274,
       "newFamiliesMonthly": [
         2,
         6,
@@ -1322,7 +1322,7 @@
         11,
         9,
         10,
-        0
+        1
       ],
       "newUBMonthly": [
         3,
@@ -1336,7 +1336,7 @@
         38,
         42,
         43,
-        0
+        3
       ]
     }
   },
@@ -1426,10 +1426,10 @@
       145,
       156,
       129,
-      20
+      32
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-06T19:21:02.523Z",
+  "lastUpdated": "2026-12-08T00:33:52.232Z",
   "syncWarnings": []
 }
