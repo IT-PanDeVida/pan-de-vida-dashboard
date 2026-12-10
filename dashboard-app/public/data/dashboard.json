@@ -1,41 +1,41 @@
 {
   "overview": {
-    "totalBeneficiaries": 2847,
-    "totalAccounts": 768,
-    "newFamilies": 173,
-    "totalDeliveries": 10265,
+    "totalBeneficiaries": 2846,
+    "totalAccounts": 767,
+    "newFamilies": 172,
+    "totalDeliveries": 10316,
     "deliveriesMonthly": [
       266,
       456,
       910,
       589,
       659,
-      737,
-      645,
-      1712,
-      792,
-      727,
-      576,
-      164
+      733,
+      644,
+      1701,
+      790,
+      720,
+      572,
+      214
     ],
-    "totalReached": 2338
+    "totalReached": 2340
   },
   "hotMeals": {
-    "plates": 5749,
-    "families": 373,
+    "plates": 5778,
+    "families": 379,
     "monthly": [
       66,
       250,
       575,
       287,
       421,
-      374,
-      368,
-      424,
-      364,
-      408,
-      448,
-      143
+      370,
+      367,
+      413,
+      362,
+      401,
+      444,
+      171
     ],
     "familiesMonthly": [
       26,
@@ -49,22 +49,22 @@
       113,
       114,
       123,
-      80
+      89
     ],
     "people": {
-      "estimate": 1320,
-      "registered": 804,
-      "households": 232,
-      "notRegistered": 139,
-      "activeHouseholds": 774,
+      "estimate": 1340,
+      "registered": 806,
+      "households": 233,
+      "notRegistered": 144,
+      "activeHouseholds": 773,
       "avgHouseholdSize": 3.71
     }
   },
   "groceries": {
-    "bags": 1004,
-    "ub": 560,
-    "avgCost": 17.4398406374502,
-    "totalCost": 17509.6,
+    "bags": 1006,
+    "ub": 562,
+    "avgCost": 17.44469184890656,
+    "totalCost": 17549.36,
     "monthly": [
       29,
       48,
@@ -77,7 +77,7 @@
       22,
       95,
       8,
-      0
+      2
     ],
     "ubMonthly": [
       29,
@@ -91,7 +91,7 @@
       22,
       92,
       9,
-      47
+      49
     ],
     "costMonthly": [
       465.98,
@@ -105,12 +105,12 @@
       1967.52,
       1553.01,
       117.44,
-      934.36
+      974.12
     ]
   },
   "clothing": {
-    "donations": 752,
-    "ub": 250,
+    "donations": 772,
+    "ub": 255,
     "monthly": [
       0,
       60,
@@ -123,7 +123,7 @@
       77,
       93,
       70,
-      20
+      40
     ],
     "ubMonthly": [
       0,
@@ -137,7 +137,7 @@
       52,
       49,
       46,
-      20
+      33
     ]
   },
   "health": {
@@ -848,9 +848,9 @@
     },
     "urbanFarm": {
       "goal": null,
-      "done": 27
+      "done": 26
     },
-    "total": 408,
+    "total": 407,
     "newThisYear": {
       "ideal": 12,
       "full": 12,
@@ -1062,7 +1062,7 @@
       201,
       209,
       186,
-      34
+      37
     ]
   },
   "sharkTank": {
@@ -1144,7 +1144,7 @@
     "vbsUnique": 464,
     "professionsOfFaith": 0,
     "professionsOfFaithAllTime": 2,
-    "personasAlcanzadas": 2298,
+    "personasAlcanzadas": 2300,
     "biblesMonthly": [
       12,
       41,
@@ -1227,23 +1227,23 @@
       990,
       1065,
       1029,
-      455
+      469
     ]
   },
   "beneficiaries": {
     "combined": {
-      "accounts": 768,
-      "beneficiaries": 2847,
+      "accounts": 767,
+      "beneficiaries": 2846,
       "girls": 425,
       "boys": 429,
-      "newFamilies": 173,
-      "newUB": 624,
+      "newFamilies": 172,
+      "newUB": 623,
       "newFamiliesMonthly": [
         2,
         9,
         14,
         12,
-        13,
+        12,
         16,
         19,
         19,
@@ -1257,7 +1257,7 @@
         34,
         46,
         48,
-        44,
+        43,
         67,
         61,
         63,
@@ -1268,18 +1268,18 @@
       ]
     },
     "quito": {
-      "accounts": 425,
-      "beneficiaries": 1423,
+      "accounts": 424,
+      "beneficiaries": 1422,
       "girls": 247,
       "boys": 264,
-      "newFamilies": 100,
-      "newUB": 347,
+      "newFamilies": 99,
+      "newUB": 346,
       "newFamiliesMonthly": [
         0,
         3,
         10,
         12,
-        9,
+        8,
         8,
         12,
         9,
@@ -1293,7 +1293,7 @@
         7,
         35,
         48,
-        28,
+        27,
         31,
         43,
         26,
@@ -1377,7 +1377,7 @@
     ]
   },
   "level1": {
-    "individualsServed": 803,
+    "individualsServed": 810,
     "servedMonthly": [
       37,
       128,
@@ -1390,9 +1390,9 @@
       142,
       155,
       138,
-      27
+      41
     ],
-    "totalCost": 17509.6
+    "totalCost": 17549.36
   },
   "level2": {
     "individualsServed": 773,
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-08T22:27:02.579Z",
+  "lastUpdated": "2026-12-10T01:32:52.610Z",
   "syncWarnings": []
 }
