@@ -1085,10 +1085,10 @@
     ]
   },
   "evangelism": {
-    "bibles": 485,
+    "bibles": 491,
     "biblesByType": {
       "adult": {
-        "qty": 240,
+        "qty": 246,
         "monthly": [
           12,
           15,
@@ -1100,7 +1100,7 @@
           30,
           28,
           22,
-          11,
+          17,
           2
         ]
       },
@@ -1156,7 +1156,7 @@
       155,
       29,
       26,
-      11,
+      17,
       70
     ],
     "vbsMonthly": [
@@ -1198,7 +1198,7 @@
       155,
       29,
       26,
-      11,
+      17,
       70
     ],
     "vbsCampsMonthly": [
@@ -1226,7 +1226,7 @@
       1620,
       990,
       1065,
-      1029,
+      1039,
       469
     ]
   },
@@ -1234,7 +1234,7 @@
     "combined": {
       "accounts": 767,
       "beneficiaries": 2846,
-      "girls": 425,
+      "girls": 426,
       "boys": 429,
       "newFamilies": 172,
       "newUB": 623,
@@ -1306,7 +1306,7 @@
     "imbabura": {
       "accounts": 323,
       "beneficiaries": 1366,
-      "girls": 173,
+      "girls": 174,
       "boys": 162,
       "newFamilies": 73,
       "newUB": 277,
@@ -1377,7 +1377,7 @@
     ]
   },
   "level1": {
-    "individualsServed": 810,
+    "individualsServed": 812,
     "servedMonthly": [
       37,
       128,
@@ -1389,7 +1389,7 @@
       396,
       142,
       155,
-      138,
+      144,
       41
     ],
     "totalCost": 17549.36
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-10T01:32:52.610Z",
+  "lastUpdated": "2026-12-11T04:27:40.791Z",
   "syncWarnings": []
 }
