@@ -3,39 +3,39 @@
     "totalBeneficiaries": 2846,
     "totalAccounts": 767,
     "newFamilies": 172,
-    "totalDeliveries": 10316,
+    "totalDeliveries": 10631,
     "deliveriesMonthly": [
       266,
       456,
-      910,
-      589,
-      659,
-      733,
+      899,
+      576,
+      636,
+      727,
       644,
-      1701,
-      790,
-      720,
-      572,
-      214
+      1695,
+      767,
+      690,
+      545,
+      362
     ],
-    "totalReached": 2340
+    "totalReached": 2342
   },
   "hotMeals": {
-    "plates": 5778,
-    "families": 379,
+    "plates": 5997,
+    "families": 385,
     "monthly": [
       66,
       250,
-      575,
-      287,
-      421,
-      370,
+      564,
+      274,
+      398,
+      364,
       367,
-      413,
-      362,
-      401,
-      444,
-      171
+      407,
+      339,
+      371,
+      417,
+      319
     ],
     "familiesMonthly": [
       26,
@@ -49,22 +49,22 @@
       113,
       114,
       123,
-      89
+      154
     ],
     "people": {
-      "estimate": 1340,
-      "registered": 806,
-      "households": 233,
+      "estimate": 1362,
+      "registered": 828,
+      "households": 239,
       "notRegistered": 144,
       "activeHouseholds": 773,
       "avgHouseholdSize": 3.71
     }
   },
   "groceries": {
-    "bags": 1006,
-    "ub": 562,
-    "avgCost": 17.44469184890656,
-    "totalCost": 17549.36,
+    "bags": 1102,
+    "ub": 584,
+    "avgCost": 17.65684210526316,
+    "totalCost": 19457.84,
     "monthly": [
       29,
       48,
@@ -91,7 +91,7 @@
       22,
       92,
       9,
-      49
+      145
     ],
     "costMonthly": [
       465.98,
@@ -105,7 +105,7 @@
       1967.52,
       1553.01,
       117.44,
-      974.12
+      2882.6
     ]
   },
   "clothing": {
@@ -1085,7 +1085,7 @@
     ]
   },
   "evangelism": {
-    "bibles": 491,
+    "bibles": 565,
     "biblesByType": {
       "adult": {
         "qty": 246,
@@ -1122,7 +1122,7 @@
         ]
       },
       "children": {
-        "qty": 221,
+        "qty": 295,
         "monthly": [
           0,
           26,
@@ -1135,7 +1135,7 @@
           0,
           0,
           0,
-          68
+          142
         ]
       }
     },
@@ -1144,7 +1144,7 @@
     "vbsUnique": 464,
     "professionsOfFaith": 0,
     "professionsOfFaithAllTime": 2,
-    "personasAlcanzadas": 2300,
+    "personasAlcanzadas": 2302,
     "biblesMonthly": [
       12,
       41,
@@ -1157,7 +1157,7 @@
       29,
       26,
       17,
-      70
+      144
     ],
     "vbsMonthly": [
       0,
@@ -1199,7 +1199,7 @@
       29,
       26,
       17,
-      70
+      144
     ],
     "vbsCampsMonthly": [
       0,
@@ -1227,7 +1227,7 @@
       990,
       1065,
       1039,
-      469
+      677
     ]
   },
   "beneficiaries": {
@@ -1341,9 +1341,9 @@
     }
   },
   "christmas": {
-    "hotMeals": 180,
-    "groceries": 47,
-    "toys": 68,
+    "hotMeals": 399,
+    "groceries": 143,
+    "toys": 154,
     "monthly": [
       0,
       0,
@@ -1356,7 +1356,7 @@
       0,
       0,
       0,
-      394
+      880
     ]
   },
   "emergency": {
@@ -1392,10 +1392,10 @@
       144,
       41
     ],
-    "totalCost": 17549.36
+    "totalCost": 19457.84
   },
   "level2": {
-    "individualsServed": 773,
+    "individualsServed": 790,
     "servedMonthly": [
       109,
       93,
@@ -1408,7 +1408,7 @@
       186,
       147,
       134,
-      69
+      143
     ],
     "totalCost": 51528.89000000001
   },
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-13T02:59:19.614Z",
+  "lastUpdated": "2026-12-14T02:30:54.560Z",
   "syncWarnings": []
 }
