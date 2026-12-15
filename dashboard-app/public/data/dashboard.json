@@ -1,8 +1,8 @@
 {
   "overview": {
-    "totalBeneficiaries": 2846,
-    "totalAccounts": 767,
-    "newFamilies": 172,
+    "totalBeneficiaries": 2852,
+    "totalAccounts": 769,
+    "newFamilies": 174,
     "totalDeliveries": 10631,
     "deliveriesMonthly": [
       266,
@@ -56,7 +56,7 @@
       "registered": 828,
       "households": 239,
       "notRegistered": 144,
-      "activeHouseholds": 773,
+      "activeHouseholds": 775,
       "avgHouseholdSize": 3.71
     }
   },
@@ -840,11 +840,11 @@
     },
     "basicFarm": {
       "goal": 118,
-      "done": 168
+      "done": 169
     },
     "multiplication": {
       "goal": 108,
-      "done": 149
+      "done": 148
     },
     "urbanFarm": {
       "goal": null,
@@ -854,7 +854,7 @@
     "newThisYear": {
       "ideal": 12,
       "full": 12,
-      "basic": 35,
+      "basic": 36,
       "multiplication": 78,
       "urban": 36
     },
@@ -870,7 +870,7 @@
       13,
       13,
       13,
-      0
+      1
     ],
     "urbanMonthly": [
       0,
@@ -926,7 +926,7 @@
       3,
       3,
       3,
-      0
+      1
     ],
     "multiplicationMonthly": [
       7,
@@ -1062,7 +1062,7 @@
       201,
       209,
       186,
-      37
+      41
     ]
   },
   "sharkTank": {
@@ -1232,12 +1232,12 @@
   },
   "beneficiaries": {
     "combined": {
-      "accounts": 767,
-      "beneficiaries": 2846,
-      "girls": 424,
-      "boys": 429,
-      "newFamilies": 172,
-      "newUB": 623,
+      "accounts": 769,
+      "beneficiaries": 2852,
+      "girls": 425,
+      "boys": 430,
+      "newFamilies": 174,
+      "newUB": 629,
       "newFamiliesMonthly": [
         2,
         9,
@@ -1250,7 +1250,7 @@
         22,
         14,
         31,
-        2
+        4
       ],
       "newUBMonthly": [
         3,
@@ -1264,7 +1264,7 @@
         76,
         61,
         115,
-        6
+        12
       ]
     },
     "quito": {
@@ -1304,12 +1304,12 @@
       ]
     },
     "imbabura": {
-      "accounts": 323,
-      "beneficiaries": 1366,
-      "girls": 172,
-      "boys": 162,
-      "newFamilies": 73,
-      "newUB": 277,
+      "accounts": 325,
+      "beneficiaries": 1372,
+      "girls": 173,
+      "boys": 163,
+      "newFamilies": 75,
+      "newUB": 283,
       "newFamiliesMonthly": [
         2,
         6,
@@ -1322,7 +1322,7 @@
         11,
         9,
         10,
-        2
+        4
       ],
       "newUBMonthly": [
         3,
@@ -1336,7 +1336,7 @@
         38,
         42,
         43,
-        6
+        12
       ]
     }
   },
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-14T02:30:54.560Z",
+  "lastUpdated": "2026-12-15T08:43:46.292Z",
   "syncWarnings": []
 }
