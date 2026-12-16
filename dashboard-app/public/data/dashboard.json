@@ -3,7 +3,7 @@
     "totalBeneficiaries": 2852,
     "totalAccounts": 769,
     "newFamilies": 174,
-    "totalDeliveries": 10693,
+    "totalDeliveries": 10962,
     "deliveriesMonthly": [
       266,
       451,
@@ -61,10 +61,10 @@
     }
   },
   "groceries": {
-    "bags": 1108,
-    "ub": 587,
-    "avgCost": 17.66888086642599,
-    "totalCost": 19577.12,
+    "bags": 1377,
+    "ub": 622,
+    "avgCost": 17.540167029774874,
+    "totalCost": 24152.81,
     "monthly": [
       29,
       48,
@@ -91,7 +91,7 @@
       22,
       92,
       9,
-      151
+      420
     ],
     "costMonthly": [
       465.98,
@@ -105,7 +105,7 @@
       1967.52,
       1553.01,
       117.44,
-      3001.88
+      7577.57
     ]
   },
   "clothing": {
@@ -1227,7 +1227,7 @@
       990,
       1065,
       1039,
-      689
+      1692
     ]
   },
   "beneficiaries": {
@@ -1342,8 +1342,8 @@
   },
   "christmas": {
     "hotMeals": 399,
-    "groceries": 149,
-    "toys": 160,
+    "groceries": 418,
+    "toys": 372,
     "monthly": [
       0,
       0,
@@ -1356,7 +1356,7 @@
       0,
       0,
       0,
-      898
+      1859
     ]
   },
   "emergency": {
@@ -1392,7 +1392,7 @@
       144,
       54
     ],
-    "totalCost": 19577.12
+    "totalCost": 24152.81
   },
   "level2": {
     "individualsServed": 790,
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-16T05:04:15.703Z",
+  "lastUpdated": "2026-12-16T20:19:22.731Z",
   "syncWarnings": []
 }
