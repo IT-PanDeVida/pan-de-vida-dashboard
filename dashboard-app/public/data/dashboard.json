@@ -968,10 +968,10 @@
     "fund": {
       "year": 2026,
       "disbursed": 278.99,
-      "repaid": 325.64,
+      "repaid": 379.86,
       "totalDisbursed": 31184.19,
-      "totalRepaid": 23780.63,
-      "outstanding": 8988.56,
+      "totalRepaid": 23834.85,
+      "outstanding": 8934.34,
       "repaymentRate": 71,
       "loansMonthly": [
         0,
@@ -1012,8 +1012,8 @@
         58,
         10,
         0,
-        0,
-        0
+        20,
+        34.22
       ]
     },
     "locations": [
@@ -1356,7 +1356,7 @@
       0,
       0,
       0,
-      1871
+      1872
     ]
   },
   "emergency": {
@@ -1430,6 +1430,6 @@
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-18T16:49:13.226Z",
+  "lastUpdated": "2026-12-19T15:56:19.805Z",
   "syncWarnings": []
 }
