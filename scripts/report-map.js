@@ -236,7 +236,10 @@ function extractGroceries(r, m = {}) {
     ub: ubBU,
     avgCost,
     totalCost,
-    monthly: monthlyByDate(r.groceries),
+    // Every grocery bag, Christmas included, like bags / totalCost / ub. The VIVERES
+    // report only covers "Tipo 1 (Hambre)" (Dec 2026: 4 of 431 bags), so it is just
+    // the fallback when the live SOQL series fails.
+    monthly: ms.groceries?.qty ?? monthlyByDate(r.groceries),
     ubMonthly: ms.groceries?.ub ?? null,     // distinct people per month (months overlap)
     costMonthly: ms.groceries?.cost ?? null, // $ Total_Cost__c per month
   };
