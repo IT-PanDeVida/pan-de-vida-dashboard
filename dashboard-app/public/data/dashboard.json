@@ -18,7 +18,7 @@
       701,
       845
     ],
-    "totalReached": 2368
+    "totalReached": 2385
   },
   "hotMeals": {
     "plates": 6030,
@@ -840,22 +840,22 @@
     },
     "basicFarm": {
       "goal": 118,
-      "done": 169
+      "done": 170
     },
     "multiplication": {
       "goal": 108,
-      "done": 153
+      "done": 156
     },
     "urbanFarm": {
       "goal": null,
       "done": 26
     },
-    "total": 412,
+    "total": 416,
     "newThisYear": {
       "ideal": 12,
       "full": 12,
-      "basic": 36,
-      "multiplication": 83,
+      "basic": 37,
+      "multiplication": 87,
       "urban": 36
     },
     "monthly": [
@@ -870,7 +870,7 @@
       13,
       13,
       13,
-      6
+      11
     ],
     "urbanMonthly": [
       0,
@@ -926,7 +926,7 @@
       3,
       3,
       3,
-      1
+      2
     ],
     "multiplicationMonthly": [
       7,
@@ -940,7 +940,7 @@
       10,
       10,
       10,
-      5
+      9
     ]
   },
   "meps": {
@@ -950,7 +950,7 @@
     "finished": 102,
     "aborted": 79,
     "marketReady": 10,
-    "participants": 362,
+    "participants": 366,
     "participantsMonthly": [
       13,
       78,
@@ -963,7 +963,7 @@
       145,
       156,
       129,
-      107
+      114
     ],
     "fund": {
       "year": 2026,
@@ -1062,7 +1062,7 @@
       201,
       209,
       186,
-      134
+      149
     ]
   },
   "sharkTank": {
@@ -1144,7 +1144,7 @@
     "vbsUnique": 464,
     "professionsOfFaith": 0,
     "professionsOfFaithAllTime": 2,
-    "personasAlcanzadas": 2328,
+    "personasAlcanzadas": 2345,
     "biblesMonthly": [
       12,
       41,
@@ -1227,7 +1227,7 @@
       990,
       1095,
       1072,
-      1735
+      1752
     ]
   },
   "beneficiaries": {
@@ -1413,7 +1413,7 @@
     "totalCost": 54815.51000000001
   },
   "level3": {
-    "individualsServed": 362,
+    "individualsServed": 366,
     "servedMonthly": [
       13,
       78,
@@ -1426,10 +1426,10 @@
       145,
       156,
       129,
-      107
+      114
     ],
     "totalCost": null
   },
-  "lastUpdated": "2026-12-27T17:25:07.755Z",
+  "lastUpdated": "2026-12-28T21:33:05.953Z",
   "syncWarnings": []
 }
